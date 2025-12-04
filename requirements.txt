@@ -1,0 +1,14 @@
+beautifulsoup4
+fastapi
+google-generativeai
+langchain
+langchain-chroma
+langchain-community
+langchain-google-genai
+python-dotenv
+requests
+selenium
+uvicorn
+webdriver-manager
+jq
+sentence-transformers

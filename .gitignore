@@ -1,0 +1,5 @@
+venv/
+.env
+__pycache__/
+vectorstore_db_local/
+scraped_data/
